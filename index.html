@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>365threesixfive | Premium Videography & Photography in Calicut</title>
+    <meta name="description" content="Professional videography and photography services in Calicut. Cinematic events, high-end commercial shoots, and professional portraiture. Capturing every frame of your story.">
+    <meta name="keywords" content="videography Calicut, photography Calicut, wedding films Kerala, cinematic storytelling, 365threesixfive">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Lexend:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="loading">
+    
+    <!-- Cinematic Overlays -->
+    <div class="film-grain"></div>
+    <div class="light-leaks"></div>
+    
+    <!-- Loader -->
+    <div id="loader">
+        <div class="loader-content">
+            <h1 class="loader-logo">365</h1>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header id="header">
+        <nav class="nav-container glass">
+            <a href="#" class="logo">365<span>threesixfive</span></a>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact" class="btn btn-primary">Contact Now</a>
+            </div>
+            <button class="mobile-toggle"><i data-lucide="menu"></i></button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-bg" style="background-image: url('images/IMG_4254.jpg');"></div>
+            <div class="hero-vignette"></div>
+            <div class="hero-bokeh" id="bokeh-container"></div>
+            <div class="hero-content">
+                <div class="tagline">Calicut's Premium Visual Studio</div>
+                <h1 class="reveal-text">Capturing Every Frame of Your Story, <br><span class="gold-text">365 Days a Year.</span></h1>
+                <p class="reveal-text">Professional Videography & Photography services in Calicut. From cinematic events to high-end commercial shoots, we bring your vision to life.</p>
+                <div class="hero-btns reveal-text">
+                    <a href="#portfolio" class="btn btn-outline">View Our Portfolio</a>
+                    <a href="#contact" class="btn btn-gold">Book a Session</a>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <span>Scroll to explore</span>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <!-- Story Section (Scroll Animation) -->
+        <section id="story-scroll">
+            <div class="story-container">
+                <div class="cinema-bar top"></div>
+                <div class="cinema-bar bottom"></div>
+                <div class="story-images">
+                    <div class="story-img active" style="background-image: url('images/IMG_4065.jpg');"></div>
+                    <div class="story-img" style="background-image: url('images/IMG_4198.jpg');"></div>
+                    <div class="story-img" style="background-image: url('images/IMG_4203.jpg');"></div>
+                    <div class="story-img" style="background-image: url('images/IMG_4206.jpg');"></div>
+                </div>
+                <div class="story-text-container">
+                    <div class="story-text text-1">
+                        <h2>The Art of Seeing</h2>
+                        <p>Every moment holds a hidden story waiting to be told.</p>
+                    </div>
+                    <div class="story-text text-2">
+                        <h2>Cinematic Vision</h2>
+                        <p>We use light and shadow to create visual poetry.</p>
+                    </div>
+                    <div class="story-text text-3">
+                        <h2>Calicut's Finest</h2>
+                        <p>Capturing the soul of our city, one frame at a time.</p>
+                    </div>
+                    <div class="story-text text-4">
+                        <h2>365 Excellence</h2>
+                        <p>Consistency in every shot, every day of the year.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Work (Masonry Grid) -->
+        <section id="portfolio">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">The Portfolio</h2>
+                    <div class="portfolio-filters reveal-buttery">
+                        <button class="filter-btn active" data-filter="all">All Works</button>
+                        <button class="filter-btn" data-filter="fashion">Fashion</button>
+                        <button class="filter-btn" data-filter="traditional">Traditional</button>
+                        <button class="filter-btn" data-filter="events">Events</button>
+                        <button class="filter-btn" data-filter="commercial">Commercial</button>
+                    </div>
+                </div>
+
+                <div class="masonry-grid" id="portfolio-grid">
+                    <!-- Hazel (Fashion - Consolidated Gallery) -->
+                    <div class="grid-item wide tall reveal-buttery gallery-trigger" data-category="fashion" data-gallery='["images/hazel/5A0A0346-2.jpg", "images/hazel/5A0A0350.jpg"]'>
+                        <img src="images/hazel/5A0A0346-2.jpg" alt="Hazel Gallery">
+                        <div class="item-overlay">
+                            <div class="overlay-content">
+                                <span>Hazel Fashion Series</span>
+                                <small>Tap to view all 2 images</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vaishnavi (Traditional - Consolidated Gallery) -->
+                    <div class="grid-item wide reveal-buttery gallery-trigger" data-category="traditional" data-gallery='["images/VAISHNAVI/ADS01160.jpg.jpeg", "images/VAISHNAVI/ADS01020.jpg.jpeg", "images/VAISHNAVI/ADS01053.jpg.jpeg", "images/VAISHNAVI/ADS01107.jpg.jpeg", "images/VAISHNAVI/ADS01123.jpg.jpeg", "images/VAISHNAVI/ADS01217.jpg.jpeg", "images/VAISHNAVI/ADS01225 1.jpg.jpeg", "images/VAISHNAVI/ADS01225 copy.jpg.jpeg", "images/VAISHNAVI/ADS01231.jpg.jpeg"]'>
+                        <img src="images/VAISHNAVI/ADS01160.jpg.jpeg" alt="Vaishnavi Gallery">
+                        <div class="item-overlay">
+                            <div class="overlay-content">
+                                <span>Vaishnavi Series</span>
+                                <small>Tap to view all 9 images</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Half Saree (Traditional - Consolidated Gallery) -->
+                    <div class="grid-item tall reveal-buttery gallery-trigger" data-category="traditional" data-gallery='["images/HALF SAREE/ADS04716.jpg.jpeg", "images/HALF SAREE/ADS04255.jpg.jpeg", "images/HALF SAREE/ADS04583.jpg.jpeg"]'>
+                        <img src="images/HALF SAREE/ADS04716.jpg.jpeg" alt="Half Saree Gallery">
+                        <div class="item-overlay">
+                            <div class="overlay-content">
+                                <span>Half Saree Series</span>
+                                <small>Tap to view all 3 images</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- House Warming (Events - Consolidated Gallery) -->
+                    <div class="grid-item reveal-buttery gallery-trigger" data-category="events" data-gallery='["images/HOUSE WARMING/ADS05431.jpg.jpeg", "images/HOUSE WARMING/ADS05372.jpg.jpeg", "images/HOUSE WARMING/ADS05375.jpg.jpeg", "images/HOUSE WARMING/ADS05377.jpg.jpeg", "images/HOUSE WARMING/ADS05386.jpg.jpeg", "images/HOUSE WARMING/ADS05407.jpg.jpeg", "images/HOUSE WARMING/ADS05418.jpg.jpeg", "images/HOUSE WARMING/ADS05423.jpg.jpeg", "images/HOUSE WARMING/ADS05427.jpg.jpeg"]'>
+                        <img src="images/HOUSE WARMING/ADS05431.jpg.jpeg" alt="House Warming Gallery">
+                        <div class="item-overlay">
+                            <div class="overlay-content">
+                                <span>House Warming Series</span>
+                                <small>Tap to view all 9 images</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product (Commercial - Consolidated Gallery) -->
+                    <div class="grid-item wide reveal-buttery gallery-trigger" data-category="commercial" data-gallery='["images/PRODUCT/WhatsApp Image 2026-03-30 at 10.26.20 PM.jpeg", "images/PRODUCT/WhatsApp Image 2026-03-30 at 10.26.17 PM (1).jpeg", "images/PRODUCT/WhatsApp Image 2026-03-30 at 10.26.17 PM (2).jpeg", "images/PRODUCT/WhatsApp Image 2026-03-30 at 10.26.17 PM.jpeg", "images/PRODUCT/WhatsApp Image 2026-03-30 at 10.26.18 PM (2).jpeg", "images/PRODUCT/WhatsApp Image 2026-03-30 at 10.40.44 PM (1).jpeg", "images/PRODUCT/WhatsApp Image 2026-03-30 at 10.40.44 PM.jpeg"]'>
+                        <img src="images/PRODUCT/WhatsApp Image 2026-03-30 at 10.26.20 PM.jpeg" alt="Product Gallery">
+                        <div class="item-overlay">
+                            <div class="overlay-content">
+                                <span>Product & Commercial</span>
+                                <small>Tap to view all 7 images</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vishu UAE (Events - Consolidated Gallery) -->
+                    <div class="grid-item wide tall reveal-buttery gallery-trigger" data-category="events" data-gallery='["images/vishu uae/ADS02956.jpg.jpeg", "images/vishu uae/ADS02565.jpg.jpeg", "images/vishu uae/ADS02724.jpg.jpeg", "images/vishu uae/ADS02691.jpg.jpeg", "images/vishu uae/ADS02604.jpg.jpeg", "images/vishu uae/ADS02612.jpg.jpeg", "images/vishu uae/ADS02633.jpg.jpeg", "images/vishu uae/ADS02642.jpg.jpeg", "images/vishu uae/ADS02650.jpg.jpeg", "images/vishu uae/ADS02672.jpg.jpeg", "images/vishu uae/ADS02682.jpg.jpeg", "images/vishu uae/ADS02688.jpg.jpeg", "images/vishu uae/ADS02695.jpg.jpeg", "images/vishu uae/ADS02697.jpg.jpeg", "images/vishu uae/ADS02726 1.jpg.jpeg", "images/vishu uae/ADS02726.jpg.jpeg", "images/vishu uae/ADS02732.jpg.jpeg", "images/vishu uae/ADS02857.jpg.jpeg", "images/vishu uae/ADS02920.jpg.jpeg"]'>
+                        <img src="images/vishu uae/ADS02956.jpg.jpeg" alt="Vishu UAE Gallery">
+                        <div class="item-overlay">
+                            <div class="overlay-content">
+                                <span>Vishu UAE Series</span>
+                                <small>Tap to view all 19 images</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Overlay -->
+        <div id="lightbox" class="lightbox">
+            <div class="lightbox-close"><i data-lucide="x"></i></div>
+            <div class="lightbox-content">
+                <div class="lightbox-grid" id="lightbox-grid"></div>
+            </div>
+        </div>
+
+        <!-- Full-Screen View Overlay -->
+        <div id="fullview" class="fullview">
+            <div class="fullview-close"><i data-lucide="arrow-left"></i> <span>Back to Gallery</span></div>
+            <img id="fullview-img" src="" alt="Full View">
+        </div>
+
+        <!-- Services Section -->
+        <section id="services">
+            <div class="container">
+                <h2 class="section-title text-center">Our Expertise</h2>
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <div class="card-icon"><i data-lucide="heart"></i></div>
+                        <h3>Cinematic Weddings & Events</h3>
+                        <p>Telling your love story through emotional, high-definition films and timeless photography.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="card-icon"><i data-lucide="briefcase"></i></div>
+                        <h3>Commercial & Brand Storytelling</h3>
+                        <p>Elevate your brand with premium visual content that captures attention and drives results.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="card-icon"><i data-lucide="camera"></i></div>
+                        <h3>Professional Portraiture & Fashion</h3>
+                        <p>Striking portraits and fashion editorials that showcase personality and style.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container">
+                <div class="about-content reveal">
+                    <h2 class="section-title">Beyond the Lens</h2>
+                    <p>Rooted in the vibrant culture of <strong>Calicut</strong>, 365threesixfive is more than a production house. We are storytellers dedicated to 4K cinematic excellence. Our commitment to quality ensures that every frame we capture remains iconic for years to come.</p>
+                    <div class="about-stats">
+                        <div class="stat"><span>4K</span>Quality</div>
+                        <div class="stat"><span>365</span>Days</div>
+                        <div class="stat"><span>100%</span>Passion</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <div class="contact-elegant reveal">
+                    <div class="contact-info-side">
+                        <span class="tagline">Get in Touch</span>
+                        <h2>Let's Create <br>Something Iconic.</h2>
+                        <p>Based in Calicut, Kerala. Available worldwide for cinematic projects.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="method">
+                                <i data-lucide="phone"></i>
+                                <div class="method-details">
+                                    <span>Direct Line</span>
+                                    <a href="tel:8792084540">8792 084 540</a>
+                                </div>
+                            </div>
+                            <div class="method">
+                                <i data-lucide="mail"></i>
+                                <div class="method-details">
+                                    <span>Enquiries</span>
+                                    <a href="mailto:threesixfive06@gmail.com">threesixfive06@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="method">
+                                <i data-lucide="map-pin"></i>
+                                <div class="method-details">
+                                    <span>Studio</span>
+                                    <p>Calicut, Kerala</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social-side">
+                        <div class="social-circle-link">
+                            <a href="#" aria-label="Instagram">
+                                <i data-lucide="instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                        <div class="social-circle-link">
+                            <a href="#" aria-label="YouTube">
+                                <i data-lucide="youtube"></i>
+                                <span>YouTube</span>
+                            </a>
+                        </div>
+                        <div class="social-circle-link">
+                            <a href="#" aria-label="Facebook">
+                                <i data-lucide="facebook"></i>
+                                <span>Facebook</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-wrap">
+                <div class="footer-logo">365<span>threesixfive</span></div>
+                <div class="footer-info">
+                    <p>&copy; 2026 365threesixfive. All Rights Reserved. Based in Calicut.</p>
+                </div>
+                <div class="animated-concept" id="clock-365">
+                    <!-- Ticking clock concept injected by JS -->
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
