@@ -390,7 +390,48 @@ document.addEventListener('DOMContentLoaded', () => {
                 duration: 0.6,
                 ease: 'elastic.out(1, 0.4)'
             });
-        });
     });
+    });
+
+    // 15. Google Form Submission (AJAX)
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+
+    if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const formData = new FormData(contactForm);
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            const originalBtnText = submitBtn.innerText;
+            
+            submitBtn.innerText = 'Sending...';
+            submitBtn.disabled = true;
+
+            // Submit to Google Forms using fetch with no-cors mode
+            fetch(contactForm.action, {
+                method: 'POST',
+                body: formData,
+                mode: 'no-cors'
+            }).then(() => {
+                formStatus.innerText = 'Thank you! Your message has been received.';
+                formStatus.className = 'form-status success';
+                contactForm.reset();
+                submitBtn.innerText = originalBtnText;
+                submitBtn.disabled = false;
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    formStatus.className = 'form-status';
+                }, 5000);
+            }).catch((error) => {
+                console.error('Form submission error:', error);
+                formStatus.innerText = 'Oops! Something went wrong. Please try again.';
+                formStatus.className = 'form-status error';
+                submitBtn.innerText = originalBtnText;
+                submitBtn.disabled = false;
+            });
+        });
+    }
 
 });

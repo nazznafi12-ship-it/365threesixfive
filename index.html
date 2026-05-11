@@ -57,7 +57,7 @@
                 <p class="reveal-text">Professional Videography & Photography services in Calicut. From cinematic events to high-end commercial shoots, we bring your vision to life.</p>
                 <div class="hero-btns reveal-text">
                     <a href="#portfolio" class="btn btn-outline">View Our Portfolio</a>
-                    <a href="#contact" class="btn btn-gold">Book a Session</a>
+                    <a href="#booking" class="btn btn-gold">Book a Session</a>
                 </div>
             </div>
             <div class="scroll-down">
@@ -238,6 +238,9 @@
         <!-- Contact Section -->
         <section id="contact">
             <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Contact Us</h2>
+                </div>
                 <div class="contact-elegant reveal">
                     <div class="contact-info-side">
                         <span class="tagline">Get in Touch</span>
@@ -269,25 +272,59 @@
                         </div>
                     </div>
                     
-                    <div class="contact-social-side">
-                        <div class="social-circle-link">
-                            <a href="#" aria-label="Instagram">
+                    <div class="contact-form-side">
+                        <form id="contact-form" action="https://docs.google.com/forms/u/0/d/e/1FAIpQLScQ8wvU6HhPV6LanILd2BxPDKbpbPwet9fr2l0-q7e-JsfRtA/formResponse" method="POST" target="_self">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="entry.391601402" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="entry.1933390192" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="entry.1386510799" placeholder="Tell us about your project..." rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                            <div id="form-status" class="form-status"></div>
+                        </form>
+                        
+                        <div class="social-links-mini">
+                            <a href="https://www.instagram.com/365.__threesixfive/?utm_source=ig_web_button_share_sheet" target="_blank" aria-label="Instagram">
                                 <i data-lucide="instagram"></i>
-                                <span>Instagram</span>
                             </a>
-                        </div>
-                        <div class="social-circle-link">
                             <a href="#" aria-label="YouTube">
                                 <i data-lucide="youtube"></i>
-                                <span>YouTube</span>
                             </a>
-                        </div>
-                        <div class="social-circle-link">
                             <a href="#" aria-label="Facebook">
                                 <i data-lucide="facebook"></i>
-                                <span>Facebook</span>
                             </a>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking">
+            <div class="container">
+                <div class="booking-card reveal">
+                    <div class="booking-content">
+                        <span class="tagline">Reserve Your Slot</span>
+                        <h2>Ready to tell your story?</h2>
+                        <p>We are currently accepting bookings for 2026. Secure your date for cinematic excellence.</p>
+                        
+                        <div class="booking-actions">
+                            <a href="https://wa.me/8792084540" target="_blank" class="btn btn-primary">
+                                <i data-lucide="message-circle"></i> Book via WhatsApp
+                            </a>
+                            <a href="mailto:threesixfive06@gmail.com" class="btn btn-outline">Send an Email</a>
+                        </div>
+                    </div>
+                    <div class="booking-visual">
+                        <!-- A placeholder for a cinematic visual or small interactive element -->
+                        <div class="shutter-animation"></div>
                     </div>
                 </div>
             </div>
@@ -297,7 +334,7 @@
     <footer id="footer">
         <div class="container">
             <div class="footer-wrap">
-                <div class="footer-logo">365<span>threesixfive</span></div>
+                <a href="https://www.instagram.com/365.__threesixfive/?utm_source=ig_web_button_share_sheet" target="_blank" class="footer-logo">365<span>threesixfive</span></a>
                 <div class="footer-info">
                     <p>&copy; 2026 365threesixfive. All Rights Reserved. Based in Calicut.</p>
                 </div>
