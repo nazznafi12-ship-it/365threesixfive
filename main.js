@@ -124,13 +124,35 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // 8. Mobile Menu Toggle (Simplified)
-    const mobileToggle = document.querySelector('.mobile-toggle');
-    if (mobileToggle) {
-        mobileToggle.addEventListener('click', () => {
-            alert('Mobile menu feature: Services, Portfolio, Contact links are available in desktop view. Mobile menu would overlay here.');
-        });
-    }
+    // 8. Cinematic Mobile Menu Logic
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuOpen = document.getElementById('menu-open');
+    const menuClose = document.getElementById('menu-close');
+    const menuLinks = document.querySelectorAll('.menu-link');
+
+    const toggleMenu = (isOpen) => {
+        if (isOpen) {
+            mobileMenu.classList.add('active');
+            lenis.stop(); // Stop scrolling
+            
+            gsap.fromTo('.menu-link', 
+                { y: 50, opacity: 0 }, 
+                { y: 0, opacity: 1, duration: 0.8, stagger: 0.1, ease: 'power3.out', delay: 0.2 }
+            );
+        } else {
+            mobileMenu.classList.remove('active');
+            lenis.start(); // Resume scrolling
+        }
+    };
+
+    if (menuOpen) menuOpen.addEventListener('click', () => toggleMenu(true));
+    if (menuClose) menuClose.addEventListener('click', () => toggleMenu(false));
+    
+    // Close menu when a link is clicked
+    menuLinks.forEach(link => {
+        link.addEventListener('click', () => toggleMenu(false));
+    });
+
 
     // 9. Buttery Smooth Story Scroll Animation (Fade Style)
     const storyImages = document.querySelectorAll('.story-img');
@@ -331,12 +353,13 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // 14. Hyperrealistic Interactive Effects (Magnetic & Tilt)
+    const isMobile = window.innerWidth < 768;
     const hero = document.getElementById('hero');
     const heroBg = document.querySelector('.hero-bg');
     const heroContent = document.querySelector('.hero-content');
     const magneticBtns = document.querySelectorAll('.btn');
 
-    if (hero) {
+    if (hero && !isMobile) {
         hero.addEventListener('mousemove', (e) => {
             const { clientX, clientY } = e;
             const { innerWidth, innerHeight } = window;
@@ -369,6 +392,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Magnetic Buttons
     magneticBtns.forEach(btn => {
         btn.addEventListener('mousemove', (e) => {
+            if (isMobile) return;
             const rect = btn.getBoundingClientRect();
             const x = e.clientX - rect.left - rect.width / 2;
             const y = e.clientY - rect.top - rect.height / 2;

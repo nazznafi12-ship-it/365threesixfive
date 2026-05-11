@@ -39,11 +39,34 @@
             <div class="nav-links">
                 <a href="#services">Services</a>
                 <a href="#portfolio">Portfolio</a>
-                <a href="#contact" class="btn btn-primary">Contact Now</a>
+                <a href="#booking" class="btn btn-primary">Book Now</a>
             </div>
-            <button class="mobile-toggle"><i data-lucide="menu"></i></button>
+            <button class="mobile-toggle" id="menu-open">
+                <i data-lucide="menu"></i>
+            </button>
         </nav>
     </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="mobile-menu">
+        <div class="menu-close" id="menu-close">
+            <i data-lucide="x"></i>
+        </div>
+        <div class="menu-content">
+            <a href="#services" class="menu-link">Services</a>
+            <a href="#portfolio" class="menu-link">Portfolio</a>
+            <a href="#booking" class="menu-link">Book Now</a>
+            <a href="#contact" class="menu-link">Contact</a>
+            
+            <div class="menu-footer">
+                <div class="social-links-mini">
+                    <a href="https://www.instagram.com/365.__threesixfive/?utm_source=ig_web_button_share_sheet" target="_blank"><i data-lucide="instagram"></i></a>
+                    <a href="#"><i data-lucide="youtube"></i></a>
+                    <a href="#"><i data-lucide="facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <main>
         <!-- Hero Section -->
